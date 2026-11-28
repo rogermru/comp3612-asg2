@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang = "en">
+
+<head>
+<meta charset="utf-8">
+<title>Fashion for Computer Scientists</title>
+<link href="https://fonts.googleapis.com/css?family=Open+Sans|Roboto+Slab&display=swap" rel="stylesheet">
+<link href="styles.css" rel="stylesheet">
+<script src = "asg2.js"></script>
+
+</head>
+
+<body>
+    <header class = "header">
+        <img>
+        <nav class = "nav"> 
+            <a href = "#" class = "nav_button1">Home</a> 
+               
+            <a href = "#" id = "browse_button" class = "nav_button">Browse</a> 
+                
+            <a href = "#" id = "category_button" class = "nav_button">Category</a> 
+                
+            <a href = "#" id = "about_button" class = "nav_button">About</a> 
+        </nav>
+        <p class = "cart">Cart()</p>
+    
+    </header>
+
+    
+        <section class = "home_view hidden">
+            <section class = "home_info_section" >
+
+                <div>
+                    <img src = "" alt = "home page hero image">
+                </div>
+
+                <div>
+                    <h1>
+                        COMP3612 Clothing Store    
+                    </h1>
+                    <p>
+                        Welcome to the the COMP3612 Clothing Store, where the options are <strong>endless</strong>
+                         and the fashion is <strong>timeless</strong>.
+                        MORE INFO HERE
+                    </p>
+                    <button>
+                        Browse Now
+                    </button>
+
+                </div>
+
+                </section>
+
+                <section class = "home_featured">
+                    <h2>
+                        Featured
+                    </h2>
+
+                    <div class = "featured_row">
+                        <div class = "featured_card">
+                            <img src = "">
+                            <h4></h4>
+                            <p></p>
+                            <button></button>
+                        </div>
+                        <div class = "featured_card">
+                            <img src = "">
+                            <h4></h4>
+                            <p></p>
+                            <button></button>
+                        </div>
+                        <div class = "featured_card">
+                            <img src = "">
+                            <h4></h4>
+                            <p></p>
+                            <button></button>
+                        </div>
+                        <div class = "featured_card">
+                            <img src = "">
+                            <h4></h4>
+                            <p></p>
+                            <button></button>
+                        </div>
+                    </div>
+                </section>
+
+        </section>
+
+        <section class = "category_view hidden">
+            <header>
+                <img >
+                <h1>Category View</h1>
+            </header>
+            <section class = "category_cards">
+               <!--- <div class = "category_card">
+                    <img src = "https://cdn.dummyjson.com/product-images/groceries/ice-cream/1.webp">
+                    <h4>Example Category</h4>
+                    <button id = "explore_button">Explore</button>
+                </div> --> 
+
+            </section>
+        </section>
+
+        <section class = "browse_view hidden">
+        </section>
+
+        <section class = "singleprod_view hidden">
+            <div class = "path">
+            <a>Home</a>
+            <span>></span>
+            <a>Category</a>
+            <span>></span>
+            <a>Product</a>
+            </div>
+
+            <section class = "product">
+                <div class = "product_img_div">
+                    <img src = "https://cdn.dummyjson.com/product-images/beauty/powder-canister/1.webp">
+                </div>
+
+                <div class = "product_details">
+                    <h1 class = prod_name>Product title</h1>
+                    <h4 class = "prod_price">price</h4>
+                    <p class = "sku">Sku</p>
+                    <div class = "prod_tags"></div>
+                    <div class = "in_stock_div">
+                        <p>In Stock</p>
+                        <div class = "green_stock"></div>
+                    </div>
+                    <p class = "prod_description">prod description</p>
+                    <form class = quantity>
+                        <label>Quantity:</label>
+                        <input type = "text">
+                        <button>Add to Cart</button>
+                    </form>
+                </div>
+            </section>
+
+            <section class = "more_product_details">
+                <button class = "specs_tab">Specifications</button>
+                <button class = "reviews_tab">Reviews</button>
+                <div class = "text_div"></div>
+            </section>
+
+        </section>
+
+        <section class = "cart_view hidden">
+        </section>
+
+        <dialog id = "about_section">
+            <div class = "dialog_content">
+                <button class = "dialog_close">x</button>
+                <h2>Comp3612 Asg2 Clothing Store</h2>
+                <p>Welcome to the the COMP3612 Clothing Store, where the options are <strong>endless</strong>
+                         and the fashion is <strong>timeless</strong>.
+                        MORE INFO HERE</p>
+                <div class = "tech_row">
+                    <div class = "css">
+                        CSS
+                    </div>
+                    <div class = "html">
+                      HTML
+                    </div>
+                    <div class = "js">
+                        JS
+                    </div>
+                </div>
+                <p>Author: Roger</p>
+                <a class = "github_link">Github</a>
+            </div>
+        </dialog>
+         
+
+
+
+     <footer class = "footer">
+        <div>
+            <h4>Customer Service</h4>
+            <p>Contact Us</p>
+            <p>Size Guide</p>
+            <p>Returns</p>
+            <p>Shipping Info</p>  
+        </div>
+        <div>
+            <h4>Company</h4>
+            <p>About Us</p>
+            <p>Careers</p>
+            <p>Press</p>
+            <p>Privacy Policy</p>
+        </div>
+        <div>
+            <h4>Connect</h4>
+            <p>Newsletter</p>
+            <p>Facebook</p>
+            <p>Instagram</p>
+            <p>Twitter</p>     
+        </div>
+
+        <div class = "footer_legal_mark">
+            <p> @2025 COMP3612. All rights reserved</p>
+        </div>
+    </footer>
+    
+</body>
+
+
+</html>
