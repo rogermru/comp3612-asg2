@@ -14,7 +14,7 @@
     <header class = "header">
         <img>
         <nav class = "nav"> 
-            <a href = "#" class = "nav_button1">Home</a> 
+            <a href = "#" id = "home_button" class = "nav_button">Home</a> 
                
             <a href = "#" id = "browse_button" class = "nav_button">Browse</a> 
                 
@@ -22,8 +22,7 @@
                 
             <a href = "#" id = "about_button" class = "nav_button">About</a> 
         </nav>
-        <p class = "cart">Cart()</p>
-    
+        <a href = "#" id = "cart" class = "nav_button">Cart()</a>
     </header>
 
     
@@ -102,6 +101,138 @@
         </section>
 
         <section class = "browse_view hidden">
+            <h1>Browse</h1>
+            <div class = "browse_container">
+              <!---  <section class = "filter_section">
+                    <h2>Filters</h2>
+                    <div class = "collapse">
+                        <label>Name</label>
+                        <input type="text">
+                    </div>
+                    <div class = "collapse">
+                        <label>Category</label>
+                        <input type = "checkbox"> 
+                    </div>
+                    <div class = "collapse">
+                        <label>Rating</label>
+                        <input type = "checkbox">
+                        <input type = "checkbox">
+                        <input type = "checkbox">
+                        <input type = "checkbox">
+                        <input type = "checkbox">
+                    </div>
+                    <div class = "collapse">
+                        <label>Price</label>
+                    </div>
+                </section> -->
+
+                <section class = "filter_section">
+                    <h2>Filters</h2>
+                    <div class = "collapsible">
+                        <div class = "collapsible-header">
+                            <h3>Name</h3>
+                            <span class="arrow">▼</span>
+                        </div>
+                        <div class = "collapsible-content expanded">
+                            <div class = content-inner >
+                                <input type="text" placeholder = "Name">
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class = "collapsible">
+                        <div class = "collapsible-header">
+                            <h3>Category</h3>
+                            <span class="arrow">▼</span>
+                        </div>
+                        <div class = "collapsible-content expanded">
+                            <div class = content-inner>
+                                <input type="text" >
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class = "collapsible">
+                        <div class = "collapsible-header">
+                            <h3>Rating</h3>
+                            <span class="arrow">▼</span>
+                        </div>
+                        <div class = "collapsible-content expanded">
+                            
+                            <div class = content-inner>
+                                <div class = rating_container>
+                                    <input type="checkbox">
+                                    <div>&#x2605</div> <!--- Learned about stars from https://www.dev-toolbox.tech/tools/html-entity/entities/star-->
+                                </div>
+                                <div  class = rating_container>
+                                    <input type="checkbox">
+                                    <div >&#x2605 &#x2605</div>
+                                </div>
+                                <div  class = rating_container>
+                                    <input type="checkbox">
+                                    <div >&#x2605 &#x2605 &#x2605</div>
+                                </div>
+                                <div  class = rating_container>
+                                    <input type="checkbox">
+                                    <div>&#x2605 &#x2605 &#x2605 &#x2605</div>
+                                </div>
+                                <div  class = rating_container>
+                                    <input type="checkbox">
+                                    <div >&#x2605 &#x2605 &#x2605 &#x2605 &#x2605</div> 
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class = "collapsible">
+                        <div class = "collapsible-header">
+                            <h3>Price</h3>
+                            <span class="arrow">▼</span>
+                        </div>
+                        <div class = "collapsible-content expanded">
+                            <div class = content-inner>
+                                <label>Min</label>
+                                <input type="text" value = 0>
+                                <p></p>
+                                <label>Max</label>
+                                <input type="text">
+                            </div>
+                        </div>
+                    </div>
+                </section>
+
+                <section class = "resulting_products">
+                    <label>Sort</label>
+                    <select>
+                        <option>Product Name</option>
+                        <option>Price</option>
+                        <option>Category</option>
+                    </select>
+                    <div>
+                        <h4>Results</h4>
+                        <button id = "clear_all_filters"></button>
+                        <div class = "current_filter">
+                            <div class = "filter_displayed">
+                                <p>Example filter</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class = "product_cards">
+                        <div class = "product_card">
+                            <img>
+                            <h4>Example prod title</h4>
+                            <p>Price</p>
+                            <button>Add to Cart</button>
+                        </div>
+                        <div class = "product_card">
+                            <img>
+                            <h4>Example prod title</h4>
+                            <p>Price</p>
+                            <button>Add to Cart</button>
+                        </div>
+                    </div>
+                </section>
+            </div>
         </section>
 
         <section class = "singleprod_view hidden">
@@ -144,7 +275,64 @@
 
         </section>
 
-        <section class = "cart_view hidden">
+        <section class = "cart_view ">
+            <h1>Shopping Cart</h1>
+            
+            <div class = "cart_section">
+                <table class = "cart_table">
+                    <tr class = "th_row">
+                        <th class = "del_item_col">LEAVE BLANK WHEN DONE</th>
+                        <th class = "img_col">Items</th>
+                        <th class = "title_col">Blank</th>
+                        <th class = "price_col">Price</th>
+                        <th class = "quantity_col">Quantity</th>
+                        <th class = "subtotal_col">Subtotal</th>
+                    </tr>
+                    <tr>
+                        <td><button>-</button></td>
+                        <td><img src = ""></td>
+                        <td><p>Example TITLE</p></td>
+                        <td><p>Example PRICE</p></td>
+                        <td><p>Example QUANTITY</p></td>
+                        <td><p>Example SUBTOTAL</p></td>
+                    </tr>
+
+                </table>
+            </div>
+
+            <div class = "ship_summ_container">
+                <div class = "shipping_container">
+                    <h4>Shipping</h4>
+                    <select>
+                        <option>Standard</option>
+                        <option>Express</option>
+                        <option>Priority</option>
+                    </select>
+                    <select>
+                        <option>Canada</option>
+                        <option>US</option>
+                        <option>International</option>
+                    </select>
+                </div>
+
+                <div class = "summary_container">
+                    <h4>Summary</h4>
+                    <div class = "breakdown_container">
+                        <div>
+                            <p>Merchandise</p>
+                            <p>Shipping</p>
+                            <p>Tax</p>
+                            <strong >Total</strong>
+                        </div>
+                        <div>
+                            <p>Example price</p>
+                        </div>
+                    </div>
+                    <button id = "checkout_button">Checkout</button>
+                </div>
+            </div>
+            
+            
         </section>
 
         <dialog id = "about_section">
