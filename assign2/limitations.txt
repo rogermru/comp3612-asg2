@@ -1,2 +1,0 @@
-Known Limitations: All filters, category -> Browse view, remove item from cart button, small incomplete html/css styling
-such as on the home page, accordion on filters. 
