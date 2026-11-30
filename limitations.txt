@@ -1,2 +1,2 @@
 Known Limitations: All filters, category -> Browse view, remove item from cart button, small incomplete html/css styling
-such as on the home page, accordion on filters. 
+such as on the home page, accordion on filters, second browse now button on home doesn't have functionality.
