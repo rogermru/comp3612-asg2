@@ -26,7 +26,7 @@
     </header>
 
     
-        <section class = "home_view hidden">
+        <section class = "home_view ">
             <section class = "home_info_section" >
 
                 <div>
@@ -35,10 +35,10 @@
 
                 <div>
                     <h1>
-                        COMP3612 Clothing Store    
+                        COMP3612 Online Store    
                     </h1>
                     <p>
-                        Welcome to the the COMP3612 Clothing Store, where the options are <strong>endless</strong>
+                        Welcome to the the COMP3612 Online Store, where the options are <strong>endless</strong>
                          and the fashion is <strong>timeless</strong>.
                         MORE INFO HERE
                     </p>
@@ -218,7 +218,7 @@
                         </div>
                     </div>
                     <div class = "product_cards">
-                        <div class = "product_card">
+                        <!---<div class = "product_card">
                             <img>
                             <h4>Example prod title</h4>
                             <p>Price</p>
@@ -229,7 +229,7 @@
                             <h4>Example prod title</h4>
                             <p>Price</p>
                             <button>Add to Cart</button>
-                        </div>
+                        </div> -->
                     </div>
                 </section>
             </div>
@@ -246,11 +246,11 @@
 
             <section class = "product">
                 <div class = "product_img_div">
-                    <img src = "https://cdn.dummyjson.com/product-images/beauty/powder-canister/1.webp">
+                    <!---<img src = "https://cdn.dummyjson.com/product-images/beauty/powder-canister/1.webp"> -->
                 </div>
 
                 <div class = "product_details">
-                    <h1 class = prod_name>Product title</h1>
+                    <!---<h1 class = prod_name>Product title</h1>
                     <h4 class = "prod_price">price</h4>
                     <p class = "sku">Sku</p>
                     <div class = "prod_tags"></div>
@@ -263,7 +263,7 @@
                         <label>Quantity:</label>
                         <input type = "text">
                         <button>Add to Cart</button>
-                    </form>
+                    </form>  -->
                 </div>
             </section>
 
@@ -275,27 +275,27 @@
 
         </section>
 
-        <section class = "cart_view ">
+        <section class = "cart_view hidden">
             <h1>Shopping Cart</h1>
             
             <div class = "cart_section">
                 <table class = "cart_table">
                     <tr class = "th_row">
-                        <th class = "del_item_col">LEAVE BLANK WHEN DONE</th>
+                        <th class = "del_item_col"></th>
                         <th class = "img_col">Items</th>
-                        <th class = "title_col">Blank</th>
+                        <th class = "title_col"></th>
                         <th class = "price_col">Price</th>
                         <th class = "quantity_col">Quantity</th>
                         <th class = "subtotal_col">Subtotal</th>
                     </tr>
-                    <tr>
-                        <td><button>-</button></td>
+                    <!---<tr>
+                        <td><button class = "remove_item_button">remove</button></td>
                         <td><img src = ""></td>
                         <td><p>Example TITLE</p></td>
                         <td><p>Example PRICE</p></td>
                         <td><p>Example QUANTITY</p></td>
                         <td><p>Example SUBTOTAL</p></td>
-                    </tr>
+                    </tr> --->
 
                 </table>
             </div>
@@ -303,12 +303,12 @@
             <div class = "ship_summ_container">
                 <div class = "shipping_container">
                     <h4>Shipping</h4>
-                    <select>
+                    <select class = "ship_speed" value = "Standard">
                         <option>Standard</option>
                         <option>Express</option>
                         <option>Priority</option>
                     </select>
-                    <select>
+                    <select class = "country_tax" value = "Canada">
                         <option>Canada</option>
                         <option>US</option>
                         <option>International</option>
@@ -324,8 +324,8 @@
                             <p>Tax</p>
                             <strong >Total</strong>
                         </div>
-                        <div>
-                            <p>Example price</p>
+                        <div class = "summary_dynam">
+                            <!--- <p>Example price</p> -->
                         </div>
                     </div>
                     <button id = "checkout_button">Checkout</button>
@@ -338,8 +338,8 @@
         <dialog id = "about_section">
             <div class = "dialog_content">
                 <button class = "dialog_close">x</button>
-                <h2>Comp3612 Asg2 Clothing Store</h2>
-                <p>Welcome to the the COMP3612 Clothing Store, where the options are <strong>endless</strong>
+                <h2>Comp3612 Asg2 Online Store</h2>
+                <p>Welcome to the the COMP3612 Online Store, where the options are <strong>endless</strong>
                          and the fashion is <strong>timeless</strong>.
                         MORE INFO HERE</p>
                 <div class = "tech_row">
@@ -354,7 +354,7 @@
                     </div>
                 </div>
                 <p>Author: Roger</p>
-                <a class = "github_link">Github</a>
+                <a href = "https://github.com/rogermru/comp3612-asg2" class = "github_link">Github</a>
             </div>
         </dialog>
          
